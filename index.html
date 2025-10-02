@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="title">
+                <h1>Cursos Técnicos - Etec Darcy Pereira de Moraes</h1>
+            </div>
+            <div class="descricao">
+                <h4>Itapetininga - SP</h4>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section>
+            <div class="informatica">
+                <h1>Informática para Internet</h1>
+                <img src="https://inscricoes.unicesumar.edu.br/assets/images/features/curso/tecnico/tecnico-em-informatica-para-internet.webp" alt="">
+                <p>Vé uma formação profissional que capacita o aluno a desenvolver, organizar e manter aplicações web e dispositivos móveis,
+                     focando em aspectos como programação, design, usabilidade e acessibilidade.</p>
+                    <button id="infobtn">Detalhes</button>
+                    <div class="detalhesInfo" id="detalhesInfo" style="display: none;">
+                        <p>Período: Tarde</p>
+                        <p>Duração: 3 anos</p>
+                        <p>Áreas de Atuação: Desenvolvimento Web, E-commerce, Marketing Digital, Suporte Técnico.</p>
+                    </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="ads">
+                <h1>Análise e Desenvolvimento de Sistemas</h1>
+                <img src="https://logosinstitutoeducacional.com.br/wp-content/uploads/2019/08/Tecnico-em-Informatica.jpg"
+                    alt="">
+                <p>É um curso tecnólogo que forma profissionais para criar, implementar e manter softwares e sistemas computacionais, 
+                    abrangendo desde a análise das necessidades dos usuários até o desenvolvimento e testes do código, banco de dados e infraestrutura. </p>
+                    <button id="adsbtn">Detalhes</button>
+                    <div class="detalhesAds" id="detalhesAds" style="display: none;">
+                        <p>Período: Noite</p>
+                        <p>Duração: 3 anos</p>
+                        <p>Áreas de Atuação: Programação, Análise de Sistemas, Banco de Dados, Qualidade de Software.</p>
+                    </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>2025 - Etec Darcy Pereira de Moraes</p>
+    </footer>
+
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
